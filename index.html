@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Espacio Interior | Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+
+<header class="header">
+
+  <div class="logo-area">
+    <h1>Espacio <span>Interior</span></h1>
+    <p>Modern Interior Design Studio</p>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+    <a href="sitemap.html">Sitemap</a>
+  </nav>
+
+</header>
+
+
+<section class="hero">
+  <img id="slider" src="images/interior1.jpg" alt="Interior Design">
+</section>
+
+
+
+
+<section class="hero-text">
+
+  <h2>Designing Elegant & Functional Interiors</h2>
+
+  <p>
+    We create modern, comfortable, and aesthetic living spaces.
+  </p>
+
+</section>
+
+
+<section class="gallery-preview">
+
+  <img src="interior1.jpg" alt="Interior design image">
+  <img src="interior2.jpg" alt="Interior design image">
+  <img src="interior7.jpg" alt="Interior design image">
+
+</section>
+
+
+<section class="services">
+
+  <h2>Our Services</h2>
+
+  <table>
+
+    <tr>
+      <th colspan="2">Interior Design Solutions</th>
+    </tr>
+
+    <tr>
+      <td>Residential Design</td>
+      <td>Commercial Design</td>
+    </tr>
+
+    <tr>
+      <td rowspan="2">Consultation</td>
+      <td>Home Styling</td>
+    </tr>
+
+    <tr>
+      <td>Space Planning</td>
+    </tr>
+
+  </table>
+
+</section>
+
+
+<section class="content">
+
+  <p>
+    Every design is customized to match your lifestyle, comfort, and needs.
+  </p>
+
+  <p>
+    📧 Email:
+    <a href="mailto:info@espaciointerior.com">info@espaciointerior.com</a>
+  </p>
+
+</section>
+
+
+<section class="content">
+
+  <p>
+    🌐 Inspiration:
+    <a href="https://www.archdaily.com" target="_blank">ArchDaily</a>
+  </p>
+
+</section>
+
+
+<footer class="footer">
+  <div class="footer-content">
+
+    <h3>Espacio Interior</h3>
+    <p>Modern Interior Design Studio</p>
+    <p>Kathmandu, Nepal</p>
+    <p>Email: info@espaciointerior.com</p>
+    <p>Phone: +977-98XXXXXXXX</p>
+    <p>© 2026 All Rights Reserved</p>
+
+  </div>
+</footer>
+
+</div>
+
+
+<script>
+let images = [
+  "interior1.jpg",
+  "interior3.jpg",
+  "interior8.jpg",
+  "interior4.jpg",
+  "interior5.jpg"
+];
+
+
+let i = 0;
+
+setInterval(function() {
+  document.getElementById("slider").src = images[i];
+  i = (i + 1) % images.length;
+}, 3000);
+</script>
+
+</body>
+</html>
